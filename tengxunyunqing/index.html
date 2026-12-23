@@ -1,0 +1,1074 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>腾讯云轻量服务器选购_配置怎么选最划算_优惠与避坑指南</title>
+<meta name="description" content="腾讯云轻量服务器选购完整指南，详解套餐配置、带宽与流量、地域机房、续费价格和优惠活动，帮你算清成本、避开常见踩坑，选到合适实例。">
+<meta name="keywords" content="腾讯云轻量服务器选购,轻量应用服务器配置,腾讯云优惠活动,轻量服务器续费,云服务器带宽流量">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="腾讯云轻量服务器选购指南">
+<meta property="og:description" content="从配置、带宽、地域到续费价格的腾讯云轻量服务器选购全流程解析。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#1550b8;
+  --brand-soft:#e8f0ff;
+  --accent:#12b886;
+  --accent-soft:#e6f8f2;
+  --ink:#16202e;
+  --ink-2:#3c4a5e;
+  --ink-3:#6b7a90;
+  --line:#dbe3ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,46,.08);
+  --shadow-hover:0 14px 40px rgba(22,32,46,.16);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid #ffb648;outline-offset:2px;border-radius:4px;}
+::selection{background:var(--brand);color:#fff;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,3vw,2rem);}
+h3{font-size:clamp(1.08rem,2.2vw,1.3rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 5vw;}
+@media(min-width:1024px){.wrap{padding:0 24px;}}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:.5px;}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;
+}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
+  width:42px;height:38px;border:1px solid var(--line);border-radius:10px;background:#fff;
+  cursor:pointer;padding:0 9px;
+}
+.nav-toggle span{display:block;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.main-nav{display:none;}
+.main-nav.open{display:block;}
+.main-nav ul{list-style:none;margin:0;padding:.4rem 0 1rem;display:flex;flex-direction:column;gap:.2rem;}
+.main-nav a{display:block;padding:.55rem .7rem;border-radius:8px;color:var(--ink-2);font-weight:600;}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+@media(min-width:768px){
+  .nav-toggle{display:none;}
+  .main-nav,.main-nav.open{display:block;}
+  .main-nav ul{flex-direction:row;gap:.15rem;padding:0;align-items:center;}
+  .main-nav a{padding:.45rem .75rem;font-size:.94rem;}
+}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(1200px 500px at 88% -10%,rgba(18,184,134,.20),transparent 60%),
+    radial-gradient(900px 480px at 5% 0%,rgba(31,111,235,.22),transparent 62%),
+    linear-gradient(180deg,#eef4ff 0%,var(--bg) 100%);
+  padding:3rem 0 2.4rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;gap:2rem;align-items:center;}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.05fr .95fr;gap:2.6rem;}}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;letter-spacing:1px;padding:.3rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand-dark);}
+.hero-lead{font-size:1.05rem;color:var(--ink-2);max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.3rem 0 1rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,235,.32);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-3);padding:.6rem .9rem;border-top:1px solid var(--line);}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.8rem;margin-top:1.4rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2;}
+.stat small{color:var(--ink-3);font-size:.82rem;}
+
+/* ===== Sections ===== */
+section{padding:3rem 0;}
+@media(min-width:768px){section{padding:3.6rem 0;}}
+.section-head{max-width:62ch;margin-bottom:1.8rem;}
+.section-head p{color:var(--ink-3);}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ===== Filter / search ===== */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.5rem;}
+.search-box{position:relative;flex:1 1 240px;max-width:340px;}
+.search-box input{
+  width:100%;padding:.68rem .9rem .68rem 2.2rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);}
+.search-box::before{content:"🔍";position:absolute;left:.72rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.65;}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{font-size:.85rem;color:var(--ink-3);margin-left:auto;}
+
+/* ===== Cards ===== */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd2f5;}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/9;background:#dfe8f5;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);color:var(--brand-dark);
+  font-size:.75rem;font-weight:800;padding:.22rem .6rem;border-radius:999px;letter-spacing:.4px;
+}
+.card-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.35rem;font-size:1.06rem;}
+.card-body p{font-size:.92rem;color:var(--ink-3);margin-bottom:.9rem;}
+.meta{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.8rem;}
+.tag{background:var(--brand-soft);color:var(--brand-dark);font-size:.74rem;font-weight:700;padding:.18rem .55rem;border-radius:6px;}
+.tag.green{background:var(--accent-soft);color:#0b8a68;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.34rem .78rem;font-size:.82rem;font-weight:700;cursor:pointer;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.liked{background:#fff0f0;border-color:#f7b7b7;color:#c62b2b;}
+.icon-btn.saved{background:#fff9e6;border-color:#f0d58a;color:#9a6d00;}
+.price{font-weight:800;color:var(--brand-dark);font-size:1.02rem;}
+.price small{font-weight:600;color:var(--ink-3);font-size:.76rem;}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+
+/* ===== Steps ===== */
+.steps{counter-reset:step;display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem 1.2rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;width:32px;height:32px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#4d92f7);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  box-shadow:0 6px 14px rgba(31,111,235,.3);
+}
+.step h3{margin-top:.9rem;font-size:1.02rem;}
+.step p{font-size:.92rem;margin-bottom:0;}
+
+/* ===== Table ===== */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem;}
+caption{text-align:left;padding:.9rem 1rem;color:var(--ink-3);font-size:.88rem;border-bottom:1px solid var(--line);}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:#eef4ff;color:var(--brand-dark);font-weight:800;font-size:.88rem;white-space:nowrap;}
+tbody tr:hover{background:#f7faff;}
+tbody tr:last-child td{border-bottom:none;}
+
+/* ===== FAQ ===== */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;}
+.faq-item + .faq-item{border-top:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f4f8ff;}
+.faq-q .caret{transition:transform .25s;color:var(--brand);font-size:1.1rem;flex:0 0 auto;}
+.faq-q[aria-expanded="true"] .caret{transform:rotate(180deg);}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem;}
+.faq-a.open{display:block;}
+
+/* ===== Cases ===== */
+.cases{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.case:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.case img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.case-body{padding:1.1rem 1.15rem 1.2rem;}
+.case-body h3{font-size:1.05rem;margin-bottom:.4rem;}
+.case-body p{font-size:.92rem;color:var(--ink-3);}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(135deg,#12233d 0%,#1f4d92 55%,#1f6feb 100%);
+  color:#fff;border-radius:18px;padding:2.4rem 1.6rem;text-align:center;
+  box-shadow:0 18px 44px rgba(31,111,235,.28);
+}
+.cta h2{color:#fff;}
+.cta p{color:#d7e4fb;max-width:60ch;margin-inline:auto;}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22);border-color:#fff;}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none;}
+.cta .btn-primary:hover{background:#eaf1ff;}
+
+/* ===== Footer ===== */
+.site-footer{background:#0f1c2e;color:#c8d4e3;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#9fb6d1;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8098b3;
+}
+
+/* ===== Float / Toast / Modal ===== */
+.to-top{
+  position:fixed;right:16px;bottom:18px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.15rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:80;
+  background:#16202e;color:#fff;padding:.7rem 1.15rem;border-radius:10px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 10px 30px rgba(0,0,0,.28);
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;z-index:90;display:none;place-items:center;padding:1.2rem;
+  background:rgba(15,28,46,.55);backdrop-filter:blur(3px);
+}
+.modal.open{display:grid;}
+.modal-card{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem 1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.95);opacity:.6}to{transform:scale(1);opacity:1}}
+.modal-card h3{margin-bottom:.5rem;}
+.modal-card p{font-size:.94rem;}
+.modal-close{margin-top:1rem;width:100%;}
+.note-box{background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:10px;padding:1rem 1.1rem;font-size:.93rem;color:var(--ink-2);margin:1.2rem 0;}
+.note-box strong{color:var(--brand-dark);}
+ul.check{list-style:none;padding:0;margin:0 0 1rem;}
+ul.check li{position:relative;padding-left:1.6rem;margin-bottom:.5rem;color:var(--ink-2);font-size:.95rem;}
+ul.check li::before{content:"✔";position:absolute;left:0;top:0;color:var(--accent);font-weight:800;}
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="腾讯云轻量服务器选购首页">
+      <span class="logo-mark">轻</span>
+      <span>腾讯云轻量服务器选购</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#guide">选型思路</a></li>
+        <li><a href="#plans">套餐推荐</a></li>
+        <li><a href="#compare">配置对比</a></li>
+        <li><a href="#region">地域机房</a></li>
+        <li><a href="#cost">成本与续费</a></li>
+        <li><a href="#cases">实战场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 年 12 月更新 · 选购实战版</span>
+        <h1>腾讯云轻量服务器选购：<span>把配置、带宽和续费一次算明白</span></h1>
+        <p class="hero-lead">轻量应用服务器把计算、带宽、系统盘和流量包打包成一个套餐，价格透明、上手很快，但不同套餐之间的差异往往藏在 CPU 代数、带宽峰值、月流量上限和续费折扣里。下面这份选购指南围绕真实使用场景展开，帮你判断该买多大的配置、选哪个地域、什么时候下单更划算。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plans">查看套餐推荐</a>
+          <a class="btn btn-ghost" href="#compare">对比关键参数</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>4 类</b><small>典型使用场景</small></div>
+          <div class="stat"><b>9 个</b><small>主力地域可选</small></div>
+          <div class="stat"><b>7 步</b><small>选购决策流程</small></div>
+          <div class="stat"><b>12 条</b><small>常见问题解答</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=70" alt="数据中心机房机柜排列，对应腾讯云轻量服务器选购中的机房与地域选择" loading="eager" width="900" height="600">
+        <figcaption>轻量应用服务器机房与网络节点示意，地域选择直接影响访问延迟。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>腾讯云轻量服务器选购前的七个判断步骤</h2>
+        <p>很多人第一次买实例时只盯着价格，结果网站跑起来才发现带宽不够、磁盘写满、续费价格翻倍。按下面的顺序逐项确认，基本可以避开九成以上的遗憾。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>先明确用途</h3>
+          <p>是放个人博客、企业官网、小程序后端，还是跑测试环境或轻量 API？用途决定了 CPU 与内存的起步档，也决定了是否需要独立 IP 和更高带宽。</p>
+        </article>
+        <article class="step">
+          <h3>估算并发与流量</h3>
+          <p>日访问一千以内的展示型站点，2 核 2G 通常够用；有图片和大文件下载的站点，重点不在 CPU，而是月流量包和带宽峰值。</p>
+        </article>
+        <article class="step">
+          <h3>核对磁盘总额</h3>
+          <p>系统盘容量要和你的程序、日志、数据库一起算。图片多、日志不清理的站点，建议直接选容量更大的套餐，避免后期单独扩容。</p>
+        </article>
+        <article class="step">
+          <h3>选择地域与机房</h3>
+          <p>用户在国内主要城市，选就近的国内地域；面向海外用户则考虑香港、新加坡等节点。地域一旦选定通常不能随意迁移。</p>
+        </article>
+        <article class="step">
+          <h3>确认流量包规则</h3>
+          <p>套餐流量用完后会限速或按量计费，超出部分的价格和限速策略要在选购前看清楚，尤其是做视频、下载类服务时。</p>
+        </article>
+        <article class="step">
+          <h3>算清首年与续费</h3>
+          <p>活动价与续费价常常不同。选购时把两三年总成本摊平，比只比较首年价格更接近真实支出。</p>
+        </article>
+        <article class="step">
+          <h3>检查是否需备案</h3>
+          <p>国内地域的实例绑定域名对外提供网站服务，一般需要完成备案流程；香港及海外节点则不受此限制，但访问速度会有差异。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>按场景划分的套餐推荐</h2>
+        <p>下方列出常见用途对应的配置档位，可用搜索框或标签筛选你关心的场景。价格为示例性区间，实际以活动页面为准。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label for="planSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索套餐</label>
+          <input id="planSearch" type="search" placeholder="搜索场景、配置或关键词" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="场景标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="blog">个人博客</button>
+          <button class="chip" data-filter="web">企业官网</button>
+          <button class="chip" data-filter="api">小程序后端</button>
+          <button class="chip" data-filter="dev">开发测试</button>
+          <button class="chip" data-filter="oversea">海外节点</button>
+        </div>
+        <span class="filter-note" id="filterNote">共 9 个推荐档位</span>
+      </div>
+
+      <div class="grid" id="planGrid">
+
+        <article class="card" data-cat="blog" data-text="个人博客 2核2G 系统盘 静态站 建站 新手">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="笔记本屏幕上排版中的个人博客文章，对应轻量服务器小配置建站场景" loading="lazy" width="800" height="450">
+            <span class="card-badge">入门</span>
+          </div>
+          <div class="card-body">
+            <h3>2核2G · 博客与静态站</h3>
+            <p>适合 WordPress、Hexo、Halo 等博客系统，以及访客不多的展示页面。带宽与月流量足以支撑日常更新和少量图片。</p>
+            <div class="meta"><span class="tag">个人博客</span><span class="tag green">新手友好</span></div>
+            <div class="card-foot">
+              <span class="price">¥38 起<small>/年示例</small></span>
+              <span>
+                <button class="icon-btn like-btn" data-likes="128" aria-pressed="false">👍 <span>128</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="web" data-text="企业官网 2核4G 展示站 产品页 企业站 双核">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="明亮办公空间内的会议桌，象征企业官网与轻量服务器部署" loading="lazy" width="800" height="450">
+            <span class="card-badge">热门</span>
+          </div>
+          <div class="card-body">
+            <h3>2核4G · 企业官网</h3>
+            <p>页面元素多、含产品图册的企业站，内存提升到 4G 后并发余量更充裕，后台管理操作也更流畅。</p>
+            <div class="meta"><span class="tag">企业官网</span><span class="tag">并发余量</span></div>
+            <div class="card-foot">
+              <span class="price">¥88 起<small>/年示例</small></span>
+              <span>
+                <button class="icon-btn like-btn" data-likes="96" aria-pressed="false">👍 <span>96</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="api" data-text="小程序后端 2核4G 接口 数据库 Redis 后端服务">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=70" alt="屏幕上的代码与接口调用界面，对应小程序后端轻量服务器选型" loading="lazy" width="800" height="450">
+            <span class="card-badge">推荐</span>
+          </div>
+          <div class="card-body">
+            <h3>2核4G · 小程序后端</h3>
+            <p>接口服务、定时任务与小型数据库同机部署时，4G 内存能明显减少换页，适合早期上线阶段的后端服务。</p>
+            <div class="meta"><span class="tag">小程序后端</span><span class="tag green">性价比</span></div>
+            <div class="card-foot">
+              <span class="price">¥108 起<small>/年示例</small></span>
+              <span>
+                <button class="icon-btn like-btn" data-likes="154" aria-pressed="false">👍 <span>154</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dev" data-text="开发测试 2核2G 测试环境 CI 镜像 临时实例">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="技术人员在笔记本电脑前调试程序，对应开发测试用的轻量服务器" loading="lazy" width="800" height="450">
+            <span class="card-badge">低成本</span>
+          </div>
+          <div class="card-body">
+            <h3>2核2G · 开发与测试</h3>
+            <p>用于临时测试环境、构建任务或学习 Linux，价格低、开通快，用完可以随时释放，不占长期预算。</p>
+            <div class="meta"><span class="tag">开发测试</span><span class="tag">临时实例</span></div>
+            <div class="card-foot">
+              <span class="price">¥36 起<small>/年示例</small></span>
+              <span>
+                <button class="icon-btn like-btn" data-likes="72" aria-pressed="false">👍 <span>72</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="web" data-text="中大型站点 4核8G 商城 多人并发 媒体 图床">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=800&q=70" alt="服务器机房中的网络设备指示灯，对应高配轻量服务器与媒体站点" loading="lazy" width="800" height="450">
+            <span class="card-badge">进阶</span>
+          </div>
+          <div class="card-body">
+            <h3>4核8G · 中型站点</h3>
+            <p>适合小型商城、图库或多人协作系统，CPU 与内存同时提升，配合更大的系统盘应对持续写入的日志与缓存。</p>
+            <div class="meta"><span class="tag">企业官网</span><span class="tag">高并发</span></div>
+            <div class="card-foot">
+              <span class="price">¥268 起<small>/年示例</small></span>
+              <span>
+                <button class="icon-btn like-btn" data-likes="61" aria-pressed="false">👍 <span>61</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="oversea" data-text="香港节点 2核2G 海外 免备案 跨境 网站">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536599018102-9f803c140fc1?auto=format&fit=crop&w=800&q=70" alt="夜间城市天际线灯光，对应香港与海外地域的轻量服务器节点选择" loading="lazy" width="800" height="450">
+            <span class="card-badge">免备案</span>
+          </div>
+          <div class="card-body">
+            <h3>2核2G · 香港节点</h3>
+            <p>面向跨境展示、海外客户访客或需要快速上线又不想等待备案的项目，网络延迟与内地节点存在差异，需实测。</p>
+            <div class="meta"><span class="tag">海外节点</span><span class="tag green">快速上线</span></div>
+            <div class="card-foot">
+              <span class="price">¥158 起<small>/年示例</small></span>
+              <span>
+                <button class="icon-btn like-btn" data-likes="88" aria-pressed="false">👍 <span>88</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="oversea" data-text="新加坡节点 2核4G 东南亚 海外用户 API 分发">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1565967511849-76a60a516170?auto=format&fit=crop&w=800&q=70" alt="新加坡城市建筑群远景，对应轻量服务器新加坡地域节点" loading="lazy" width="800" height="450">
+            <span class="card-badge">东南亚</span>
+          </div>
+          <div class="card-body">
+            <h3>2核4G · 新加坡节点</h3>
+            <p>服务东南亚用户的小型应用、静态资源分发与轻量接口服务，内存更宽裕，适合并发的海外访问。</p>
+            <div class="meta"><span class="tag">海外节点</span><span class="tag">低延迟</span></div>
+            <div class="card-foot">
+              <span class="price">¥198 起<small>/年示例</small></span>
+              <span>
+                <button class="icon-btn like-btn" data-likes="54" aria-pressed="false">👍 <span>54</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="api" data-text="4核8G 接口服务 队列 缓存 后端 高负载">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=70" alt="机架式服务器正面接口细节，对应轻量服务器接口服务与队列任务" loading="lazy" width="800" height="450">
+            <span class="card-badge">高负载</span>
+          </div>
+          <div class="card-body">
+            <h3>4核8G · 接口与队列</h3>
+            <p>当接口服务、消息队列、缓存同时运行，4 核 8G 的处理时间更稳定，减少请求排队带来的响应抖动。</p>
+            <div class="meta"><span class="tag">小程序后端</span><span class="tag">稳定性</span></div>
+            <div class="card-foot">
+              <span class="price">¥298 起<small>/年示例</small></span>
+              <span>
+                <button class="icon-btn like-btn" data-likes="47" aria-pressed="false">👍 <span>47</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="blog" data-text="1核1G 极简 静态 单页 展示 个人">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?auto=format&fit=crop&w=800&q=70" alt="桌上翻开的笔记本与咖啡杯，对应极简静态站的轻量服务器配置" loading="lazy" width="800" height="450">
+            <span class="card-badge">超入门</span>
+          </div>
+          <div class="card-body">
+            <h3>1核1G · 极简静态站</h3>
+            <p>纯静态单页、个人作品集或临时跳转页，访问量极低时可用最小档位，主打最低预算和最快部署。</p>
+            <div class="meta"><span class="tag">个人博客</span><span class="tag">最低预算</span></div>
+            <div class="card-foot">
+              <span class="price">¥26 起<small>/年示例</small></span>
+              <span>
+                <button class="icon-btn like-btn" data-likes="39" aria-pressed="false">👍 <span>39</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有找到匹配的套餐，换个关键词或点击“全部”试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关键参数对比：别只看 CPU 和内存</h2>
+        <p>轻量服务器的差异集中在带宽峰值、月流量包、系统盘与续费折扣上。下表把常见档位横向摆开，帮助判断同一价位下哪一项更值钱。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption>常见套餐档位参数示例（价格与配置为参考区间，请以下单页面实际标注为准）</caption>
+          <thead>
+            <tr>
+              <th scope="col">档位</th>
+              <th scope="col">CPU / 内存</th>
+              <th scope="col">系统盘</th>
+              <th scope="col">带宽峰值</th>
+              <th scope="col">月流量包</th>
+              <th scope="col">更适合</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>极简档</td><td>1核1G</td><td>40G SSD</td><td>3M</td><td>300G</td><td>静态页、作品集</td>
+            </tr>
+            <tr>
+              <td>入门档</td><td>2核2G</td><td>50G SSD</td><td>5M</td><td>600G</td><td>个人博客、学习机</td>
+            </tr>
+            <tr>
+              <td>热门档</td><td>2核4G</td><td>60G SSD</td><td>8M</td><td>1000G</td><td>企业官网、小程序后端</td>
+            </tr>
+            <tr>
+              <td>进阶档</td><td>4核8G</td><td>100G SSD</td><td>10M</td><td>1500G</td><td>中型站点、接口服务</td>
+            </tr>
+            <tr>
+              <td>海外档</td><td>2核2G / 2核4G</td><td>50G–60G</td><td>6M–8M</td><td>800G–1000G</td><td>跨境展示、海外用户</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note-box">
+        <strong>选购提示：</strong>带宽峰值决定单次传输速度上限，月流量包决定你用多少不额外花钱。一个 5M 带宽的套餐，若页面图片未压缩，访客一多流量会消耗得比想象中快，建议同时开启图片压缩和浏览器缓存。
+      </div>
+      <ul class="check">
+        <li>系统盘容量要覆盖程序、数据库、日志与备份的整体增长，半年内可能翻倍才要警惕。</li>
+        <li>流量超限的处理方式有两种：限速或按量计费，长期下载类服务务必优先确认这一点。</li>
+        <li>内存比 CPU 更影响实际体验，数据库和缓存类负载中，4G 相比 2G 常带来明显提升。</li>
+        <li>活动套餐通常限制续费折扣，购买前把第二、三年的价格一并算入总成本。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="region">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>地域与机房：访问延迟、备案与合规</h2>
+        <p>地域选择是腾讯云轻量服务器选购中最容易被忽略、但后续最难更改的一项。选定后，实例通常只能在同一区域内调整配置。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="城市高楼与道路夜景，对应国内主要城市机房节点的选择" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>国内主要城市节点</h3>
+            <p>面向境内访客的网站优先选就近节点，页面加载体验最好。需要注意的是，绑定域名对外提供网站服务通常要走备案流程，周期需预留。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=800&q=70" alt="滨海城市天际线白天景象，对应香港与新加坡海外轻量服务器节点" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>香港与新加坡节点</h3>
+            <p>适合海外客户访问、跨境展示和快速上线的项目。海外节点不受境内备案约束，但从内地访问的速度受线路与时段影响，建议先小规模实测。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="数据看板上的折线与柱状统计图，对应不同地域延迟与访问数据对比" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>如何快速判定节点好坏</h3>
+            <p>用多地测速工具对比平均延迟与丢包率，再结合自身用户分布做加法。对接口类应用，延迟每降低一档，整体响应体验都有可感知的变化。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cost" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>成本与续费：首年便宜不等于长期划算</h2>
+        <p>云服务器选购里最值得花时间的是成本测算。把买断周期、续费折扣、流量超限费用和可能的额外存储放在一张算式里，再做决定。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=70" alt="桌面上计算器与账单表格，对应轻量服务器价格与续费成本测算" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>把三年费用摊平看</h3>
+            <p>活动价常见于首年，续费价格另计。用（首年价 + 次年价 + 第三年价）÷ 3 得到年均成本，再与不同档位横向比较，判断会更客观。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=70" alt="账本与笔上的数值记录，对应云服务器续费折扣与优惠券使用" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>确认续费折扣与优惠券</h3>
+            <p>下单前查看是否有续费优惠、代金券或年付折扣，并记下到期时间。提前一个月的提醒设置，能避免因忘记续费导致实例被释放。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="团队在会议桌前查看打印出的数据报表，对应轻量服务器成本优化讨论" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>隐性成本别漏算</h3>
+            <p>图片和日志占满磁盘需要扩容、流量包告急后按量计费、域名解析与证书费用，都会进入年度支出。把这些列进预算表，比只看标价更实际。</p>
+          </div>
+        </article>
+      </div>
+      <div class="note-box">
+        <strong>一条经验：</strong>当流量包经常在月中就用完，优先提高套餐档位而不是习惯性按量付费；当磁盘长期低于三成使用率，说明可能买大了，可以在下个周期降档或改做备份归档。
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>四类典型场景的选购实况</h2>
+        <p>把前面的参数放进真实项目里看，更容易理解为什么同一价位会有不同的选择。</p>
+      </div>
+      <div class="cases">
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="电脑屏幕上的数据分析仪表盘，对应以内容为主的企业官网服务器选型" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <h3>营销型企业官网</h3>
+            <p>图文并茂、每月几十篇产品更新，2 核 4G 加 8M 带宽是常见起步组合。重点是把图片压缩做在前面，月流量包就不会成为瓶颈。</p>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="桌面上的移动端界面与数据图表，对应小程序后端的轻量服务器选购" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <h3>小程序后端服务</h3>
+            <p>接口请求密集但单次数据小，内存比带宽更关键。2 核 4G 起步，把缓存放到内存里，响应时间会比单纯加带宽更稳定。</p>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="整洁的创意工作室工位，对应独立开发者的个人项目轻量服务器" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <h3>独立开发者的个人项目</h3>
+            <p>预算有限但对环境要求高，常见做法是买两台小实例，一台跑正式环境，一台做测试，同时留出流量余量，避免影响线上访问。</p>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="旅行途中拍摄的海外街景，对应跨境展示用海外节点服务器" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <h3>面向海外访客的展示项目</h3>
+            <p>需要按目标市场选地域，同时接受内地访问速度的折中。上线前用真实网络环境测一轮，比只看节点名称更可靠。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>腾讯云轻量服务器选购常见问题</h2>
+        <p>点击问题即可展开答案，内容围绕配置判断、流量规则与续费策略。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">轻量应用服务器和普通云服务器有什么区别？<span class="caret">▾</span></button>
+          <div class="faq-a">轻量应用服务器把计算、带宽和流量打包成固定套餐，开通与面板操作更简单；普通云服务器可按需自由组合 CPU、内存、带宽和磁盘，灵活度更高但配置成本也更高。个人博客、官网和小程序后端这类场景，轻量套餐通常更省心。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">2核2G 和 2核4G 到底该选哪个？<span class="caret">▾</span></button>
+          <div class="faq-a">纯静态站点、访问量不高的博客，2 核 2G 足够。只要同时运行数据库、缓存或后台管理程序，内存占用会明显上升，此时 2 核 4G 的稳定性和操作流畅度更有优势。预算允许的情况下，内存优先于 CPU 加配。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">月流量包用完后会发生什么？<span class="caret">▾</span></button>
+          <div class="faq-a">流量超出后一般会触发限速或转为按量计费，具体策略以套餐说明为准。图片、视频或安装包下载较多的站点，建议提前估算月消耗，并在流量使用到七八成时准备升级档位。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">带宽峰值 5M 够一个企业官网用吗？<span class="caret">▾</span></button>
+          <div class="faq-a">对以文字和压缩图片为主的官网，5M 通常能满足日常访问。影响体验的往往是首屏资源大小而不是带宽数字，启用图片压缩、浏览器缓存和静态资源加速后，实际体感会明显改善。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">选购后可以变更配置或更换地域吗？<span class="caret">▾</span></button>
+          <div class="faq-a">套餐档位通常支持在同一套餐内的升级或调整，涉及跨套餐或地域的变更则可能需要重新购买并迁移数据。所以地域和初始档位应在下单前确定，迁移成本要提前评估。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">香港节点一定要做备案吗？<span class="caret">▾</span></button>
+          <div class="faq-a">内地机房绑定域名对外提供网站服务一般需要完成备案，香港与海外节点不在此约束范围内。但访问速度与线路质量会因时段和运营商不同而波动，建议先短期试用再决定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">活动价购买的实例续费贵很多怎么办？<span class="caret">▾</span></button>
+          <div class="faq-a">先计算三年总成本再决定是否值得长期持有；同时关注续费优惠、年付折扣和代金券。若续费成本过高且数据可迁移，可评估在新套餐到期前做好备份，再做整体切换。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">系统盘容量怎么估比较稳妥？<span class="caret">▾</span></button>
+          <div class="faq-a">把程序本身、数据库、日志和备份一起算。日志不轮转、图片直接落盘的站点，增长速度往往超出预期。预留三成以上余量是比较稳妥的做法，避免写满后服务中断。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手第一次买，最容易踩什么坑？<span class="caret">▾</span></button>
+          <div class="faq-a">常见的是只看首年价格忽略续费、选了偏远地域导致访问慢、没有考虑流量上限、以及忘记设置到期提醒。把这四项在下单前逐一确认，基本可以避免大部分后悔的情况。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">什么时候买比较划算？<span class="caret">▾</span></button>
+          <div class="faq-a">大型促销节点与年付折扣期通常是入手时机，但更重要的是确认自己已经想清楚用途与配置。为了折扣去买过大或过小的档位，长期看都不如一次选对来得省。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一台轻量服务器能同时放网站和接口吗？<span class="caret">▾</span></button>
+          <div class="faq-a">可以，但要做好资源隔离与监控。内存充足的档位下，网站与接口同机部署很常见；注意端口规划、日志目录和备份策略，避免互相影响。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">买完之后还需要做什么优化？<span class="caret">▾</span></button>
+          <div class="faq-a">开启系统防火墙与定期备份、配置 HTTPS 证书、压缩图片资源、设置日志轮转，以及为实例绑定到期提醒。这些动作成本不高，但能明显降低后续运维压力。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>先想清楚用途，再去比价格</h2>
+        <p>把场景、带宽、流量和续费四件事确认下来，腾讯云轻量服务器选购就不再是件纠结的事。下面的操作可以帮你把这份指南留存下来，方便下单前复核。</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" id="openSubmit">提交选购问题</button>
+          <a class="btn btn-ghost" href="#plans">回到套餐推荐</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>腾讯云轻量服务器选购</h4>
+        <p style="color:#9fb6d1;font-size:.9rem;">围绕配置、带宽、地域与续费成本整理的独立选购参考资料，内容持续更新，帮助个人与团队选到合适的实例。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#guide">选型思路七步</a></li>
+          <li><a href="#plans">套餐推荐列表</a></li>
+          <li><a href="#compare">参数对比表</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关注</h4>
+        <ul>
+          <li><a href="#region">地域与机房选择</a></li>
+          <li><a href="#cost">成本与续费策略</a></li>
+          <li><a href="#cases">典型场景实况</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更新时间</h4>
+        <ul>
+          <li>最近更新：2026 年 12 月 3 日</li>
+          <li>内容定位：选购参考与经验整理</li>
+          <li>价格与配置以下单页面为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 腾讯云轻量服务器选购指南 · 独立整理资料</span>
+      <span>配置、价格与活动规则以官方页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-card">
+    <h3 id="submitTitle">提交你的选购问题</h3>
+    <p>把你的用途、预算和预计流量写下来，我们会按参数逻辑帮你判断该选哪个档位。</p>
+    <label for="questionInput" style="display:block;font-size:.88rem;font-weight:700;margin-bottom:.35rem;">问题描述</label>
+    <textarea id="questionInput" rows="4" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.94rem;" placeholder="例如：企业官网，含产品图册，日均访客约 500，预算有限，选哪个配置？"></textarea>
+    <button class="btn btn-primary modal-close" id="submitConfirm">提交并查看建议</button>
+    <button class="btn btn-ghost modal-close" id="submitCancel" style="margin-top:.5rem;">先不提交</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!open));
+    mainNav.classList.toggle('open', !open);
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth < 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 套餐筛选 + 搜索 */
+  var grid = document.getElementById('planGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('planSearch');
+  var note = document.getElementById('filterNote');
+  var empty = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') || '').toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchText = q === '' || text.indexOf(q) !== -1;
+      var ok = matchCat && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    note.textContent = '共 ' + shown + ' 个推荐档位';
+    empty.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', String(liked));
+      span.textContent = liked ? base + 1 : base;
+      if(liked){ showToast('已标记为有帮助'); }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', String(saved));
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', String(!expanded));
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 提交问题弹窗 */
+  var modal = document.getElementById('submitModal');
+  var qInput = document.getElementById('questionInput');
+  function openModal(){
+    modal.classList.add('open');
+    setTimeout(function(){ qInput.focus(); }, 60);
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('submitCancel').addEventListener('click', closeModal);
+  document.getElementById('submitConfirm').addEventListener('click', function(){
+    var v = qInput.value.trim();
+    if(v.length < 6){
+      showToast('请把用途和预算写得更详细些');
+      return;
+    }
+    closeModal();
+    showToast('已收到描述，建议先参考“选型思路七步”');
+    qInput.value = '';
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeModal(); } });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "腾讯云轻量服务器选购",
+  "url": "https://example.com/",
+  "description": "腾讯云轻量服务器选购指南，覆盖配置选择、带宽与流量规则、地域机房、成本与续费策略。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "腾讯云轻量服务器选购指南"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "轻量应用服务器和普通云服务器有什么区别？",
+      "acceptedAnswer": {"@type": "Answer", "text": "轻量应用服务器把计算、带宽和流量打包成固定套餐，开通与面板操作更简单；普通云服务器可按需自由组合配置，灵活度更高但配置成本也更高。"}
+    },
+    {
+      "@type": "Question",
+      "name": "2核2G 和 2核4G 到底该选哪个？",
+      "acceptedAnswer": {"@type": "Answer", "text": "纯静态站点、访问量不高的博客选 2 核 2G 即可；同时运行数据库、缓存或后台程序时，2 核 4G 的稳定性与流畅度更有优势。"}
+    },
+    {
+      "@type": "Question",
+      "name": "月流量包用完后会发生什么？",
+      "acceptedAnswer": {"@type": "Answer", "text": "流量超出后一般会触发限速或转为按量计费，具体以套餐说明为准，下载类站点需提前估算月消耗。"}
+    },
+    {
+      "@type": "Question",
+      "name": "香港节点一定要做备案吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "内地机房绑定域名对外提供网站服务一般需要备案，香港与海外节点不受此约束，但访问速度会因线路与时段不同而波动。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>

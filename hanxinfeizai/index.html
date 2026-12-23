@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩馨菲_韩馨菲品牌理念_韩馨菲生活方式美学</title>
+<meta name="description" content="韩馨菲是专注于生活方式美学的原创品牌，以韩馨菲品牌理念为核心，提供服饰配饰、香氛家居与会员社群体验。">
+<meta name="keywords" content="韩馨菲,韩馨菲品牌理念,韩馨菲生活方式美学,韩馨菲服饰,韩馨菲香氛">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="韩馨菲_韩馨菲品牌理念_韩馨菲生活方式美学">
+<meta property="og:description" content="韩馨菲以克制的东方审美与当代生活秩序为底色，构建服饰配饰与家居香氛的美学体系。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b2430;
+  --ink-soft:#48566a;
+  --ink-light:#7b8798;
+  --brand:#2f6f6a;
+  --brand-deep:#1f4f4b;
+  --brand-soft:#e3efed;
+  --accent:#c98c5f;
+  --accent-soft:#f6e8db;
+  --paper:#f7f9f9;
+  --card:#ffffff;
+  --line:#dfe6e7;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(27,36,48,.08);
+  --shadow-lg:0 22px 60px rgba(27,36,48,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem);letter-spacing:.02em}
+h3{font-size:clamp(1.08rem,2vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.section{padding:clamp(56px,8vw,104px) 0}
+.section-head{max-width:760px;margin:0 auto clamp(28px,5vw,52px);text-align:center}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-soft);padding:.32em .9em;border-radius:999px;margin-bottom:14px;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;justify-content:center;
+  padding:.78em 1.6em;border-radius:999px;border:1px solid transparent;
+  background:var(--brand);color:#fff;font-weight:600;cursor:pointer;font-size:.95rem;
+  transition:transform .22s ease,background .22s ease,box-shadow .22s ease;font-family:inherit;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 12px 24px rgba(47,111,106,.28)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn-ghost{background:transparent;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);box-shadow:none;color:var(--brand-deep)}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(247,249,249,.9);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.28rem;font-weight:800;letter-spacing:.06em;color:var(--brand-deep)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--accent));color:#fff;font-size:.95rem;font-weight:700;flex:0 0 auto;
+}
+.nav{display:flex;align-items:center;gap:clamp(8px,1.8vw,26px)}
+.nav a{font-size:.94rem;color:var(--ink-soft);padding:.4em .2em;position:relative;transition:color .2s}
+.nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--brand);
+  transform:scaleX(0);transform-origin:left;transition:transform .25s ease;border-radius:2px;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand-deep)}
+.nav a:hover::after,.nav a:focus-visible::after,.nav a.active::after{transform:scaleX(1)}
+.nav a.active{color:var(--brand-deep);font-weight:600}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:12px;
+  width:44px;height:40px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#1f4f4b 0%,#2f6f6a 45%,#3f8a80 100%);
+  color:#f2fbfa;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(circle at 30% 0%,rgba(201,140,95,.42),transparent 62%);pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;gap:clamp(28px,5vw,60px);grid-template-columns:1fr;align-items:center;padding:clamp(52px,9vw,100px) 0}
+.hero h1{font-size:clamp(2rem,5.4vw,3.4rem);letter-spacing:.04em;margin-bottom:.5em;color:#fff}
+.hero h1 em{font-style:normal;color:#f2c9a3}
+.hero p.lead{color:rgba(240,251,250,.86);max-width:56ch;font-size:clamp(1rem,1.7vw,1.1rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-actions .btn-ghost{color:#eaf7f5;border-color:rgba(234,247,245,.45)}
+.hero-actions .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:18px;margin-top:40px;max-width:560px}
+.hero-meta div{border-left:2px solid rgba(242,201,163,.7);padding-left:14px}
+.hero-meta strong{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);letter-spacing:.02em}
+.hero-meta span{font-size:.84rem;color:rgba(240,251,250,.72)}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.16)}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+
+/* Marquee-ish strip */
+.strip{background:var(--brand-soft);border-bottom:1px solid var(--line)}
+.strip ul{display:flex;flex-wrap:wrap;gap:clamp(12px,3vw,40px);justify-content:center;padding:16px 0;font-size:.86rem;color:var(--brand-deep);letter-spacing:.06em}
+.strip li{display:flex;align-items:center;gap:8px}
+.strip li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+
+/* About */
+.about-grid{display:grid;gap:clamp(28px,5vw,56px);grid-template-columns:1fr}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{aspect-ratio:16/11;object-fit:cover}
+.about-text h3{margin-top:1.4em}
+.about-text h3:first-child{margin-top:0}
+.hl{color:var(--brand);font-weight:700}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-top:26px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.fact strong{display:block;color:var(--brand-deep);font-size:1.5rem}
+.fact span{font-size:.84rem;color:var(--ink-light)}
+
+/* Filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.42em 1.05em;border-radius:999px;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{position:relative;flex:0 1 260px}
+.search-box input{
+  width:100%;padding:.6em .9em .6em 2.3em;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.9rem;font-family:inherit;color:var(--ink);transition:border .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.search-box::before{content:"⌕";position:absolute;left:.85em;top:50%;transform:translateY(-50%);color:var(--ink-light);font-size:1.1rem}
+
+/* Cards */
+.card-grid{display:grid;gap:clamp(16px,2.6vw,28px);grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-soft)}
+.card:focus-within{box-shadow:0 0 0 3px var(--brand-soft),var(--shadow)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:12px;left:12px;background:rgba(27,36,48,.72);color:#fff;
+  font-size:.74rem;padding:.24em .8em;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4em;font-size:1.05rem}
+.card-body p{color:var(--ink-soft);font-size:.92rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+.meta{font-size:.8rem;color:var(--ink-light)}
+.icons{display:flex;gap:8px}
+.ico-btn{
+  display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:transparent;
+  border-radius:999px;padding:.3em .7em;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;transition:all .2s ease;
+}
+.ico-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.ico-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ico-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#9c6031;font-weight:600}
+.ico-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+.empty{
+  display:none;text-align:center;padding:48px 16px;color:var(--ink-light);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* Split feature */
+.split{display:grid;gap:clamp(26px,4.6vw,54px);grid-template-columns:1fr;align-items:center}
+.split-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split-figure img{aspect-ratio:5/4;object-fit:cover}
+.steps{counter-reset:step;display:grid;gap:16px;margin-top:22px}
+.steps li{
+  counter-increment:step;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:16px 18px 16px 58px;position:relative;transition:border-color .25s,transform .25s;
+}
+.steps li::before{
+  content:counter(step,decimal-leading-zero);position:absolute;left:18px;top:16px;
+  font-weight:800;color:var(--brand);font-size:1rem;letter-spacing:.04em;
+}
+.steps li:hover{border-color:var(--brand-soft);transform:translateX(4px)}
+.steps strong{display:block;margin-bottom:.2em}
+.steps span{font-size:.9rem;color:var(--ink-soft)}
+
+/* Timeline / news */
+.timeline{position:relative;padding-left:24px;max-width:860px;margin:0 auto}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 26px 16px}
+.timeline li::before{
+  content:"";position:absolute;left:-23px;top:8px;width:12px;height:12px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand);
+}
+.timeline time{display:inline-block;font-size:.8rem;color:var(--brand);letter-spacing:.06em;margin-bottom:.3em}
+.timeline h3{font-size:1.02rem;margin-bottom:.3em}
+.timeline p{color:var(--ink-soft);font-size:.92rem;margin:0}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .25s}
+.faq-item.open{border-color:var(--brand-soft);box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:18px 56px 18px 20px;font-size:1rem;font-weight:600;color:var(--ink);position:relative;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q::after{
+  content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand);transition:transform .3s ease;line-height:1;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .36s ease}
+.faq-a p{padding:0 20px 18px;margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* Membership */
+.member{
+  background:linear-gradient(150deg,#1f4f4b,#2f6f6a);color:#eaf7f5;border-radius:26px;
+  padding:clamp(30px,5vw,56px);display:grid;gap:clamp(24px,4vw,44px);grid-template-columns:1fr;
+}
+.member h2{color:#fff}
+.member p{color:rgba(234,247,245,.82)}
+.perks{display:grid;gap:14px}
+.perk{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border-radius:14px;padding:16px 18px;border:1px solid rgba(255,255,255,.14)}
+.perk b{color:#f2c9a3;font-size:1.05rem}
+.perk span{font-size:.9rem;color:rgba(234,247,245,.84)}
+.form-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.form-row input{
+  flex:1 1 220px;padding:.8em 1.1em;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.94rem;
+}
+.form-row input::placeholder{color:rgba(234,247,245,.62)}
+.form-row input:focus{outline:none;border-color:#f2c9a3;background:rgba(255,255,255,.18)}
+.form-row .btn{background:#f2c9a3;color:#20403c}
+.form-row .btn:hover{background:#fff}
+.form-note{font-size:.82rem;color:rgba(234,247,245,.66);margin:12px 0 0}
+
+/* Comments */
+.comments{max-width:820px;margin:0 auto}
+.comment-list{display:grid;gap:14px;margin-bottom:18px}
+.comment{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.comment-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.avatar{width:34px;height:34px;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:700;font-size:.86rem}
+.comment-head strong{font-size:.94rem}
+.comment-head time{font-size:.78rem;color:var(--ink-light)}
+.comment p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.toggle-comments{text-align:center}
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,160%);z-index:120;
+  background:var(--ink);color:#fff;padding:.72em 1.4em;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);transition:transform .35s cubic-bezier(.2,.9,.3,1.3);max-width:86vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;z-index:130;display:none;place-items:center;padding:20px;
+  background:rgba(27,36,48,.62);backdrop-filter:blur(3px);
+}
+.modal.show{display:grid}
+.modal-card{
+  background:var(--card);border-radius:20px;max-width:480px;width:100%;padding:clamp(24px,4vw,36px);
+  box-shadow:var(--shadow-lg);animation:pop .3s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-card h3{margin-bottom:.4em}
+.modal-card p{color:var(--ink-soft);font-size:.94rem}
+.modal-card input,.modal-card textarea{
+  width:100%;padding:.7em .9em;border-radius:12px;border:1px solid var(--line);font-family:inherit;
+  font-size:.94rem;margin-bottom:12px;color:var(--ink);background:var(--paper);
+}
+.modal-card textarea{min-height:96px;resize:vertical}
+.modal-card input:focus,.modal-card textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:6px}
+
+/* Footer */
+.site-footer{background:#18212c;color:#c3cdd8;padding:clamp(44px,6vw,72px) 0 28px;margin-top:8px}
+.footer-grid{display:grid;gap:clamp(24px,4vw,44px);grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8em}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9b6c4}
+.site-footer li{margin-bottom:.5em}
+.site-footer a:hover{color:#f2c9a3}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:20px;font-size:.82rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#8b99a8}
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:100;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-deep);cursor:pointer;
+  display:grid;place-items:center;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (min-width:768px){
+  .hero-inner{grid-template-columns:1.05fr .95fr}
+  .about-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:.95fr 1.05fr}
+  .member{grid-template-columns:1.05fr .95fr;align-items:center}
+}
+@media (min-width:1024px){
+  .hero-meta{gap:26px}
+}
+@media (max-width:767px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;top:70px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;
+    background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .34s ease;padding:0 clamp(16px,4vw,32px);
+  }
+  .nav.open{max-height:420px;padding:8px clamp(16px,4vw,32px) 16px}
+  .nav a{padding:.85em 0;border-bottom:1px solid var(--line);font-size:.98rem}
+  .nav a::after{display:none}
+  .nav a:last-child{border-bottom:none}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{flex:1 1 auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"韩馨菲",
+  "alternateName":"HANXINFEI",
+  "url":"https://www.hanxifei.example.com/",
+  "logo":"https://www.hanxifei.example.com/logo.png",
+  "description":"韩馨菲是专注生活方式美学的原创品牌，涵盖服饰配饰、香氛家居与会员社群体验。",
+  "foundingDate":"2016",
+  "areaServed":"CN",
+  "slogan":"在克制中，把日子过成想要的样子",
+  "sameAs":["https://weibo.com/","https://www.douyin.com/"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="韩馨菲 首页">
+      <span class="logo-mark">馨</span>韩馨菲
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">品牌理念</a>
+      <a href="#series">产品系列</a>
+      <a href="#craft">工艺细节</a>
+      <a href="#news">品牌动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入社群</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">HANXINFEI · 生活方式美学</span>
+        <h1>韩馨菲：在克制的东方审美里，<em>把日常过成风景</em></h1>
+        <p class="lead">韩馨菲是一个以生活方式美学为核心的原创品牌，围绕服饰配饰、香氛家居与会员社群构建完整体验。我们相信真正高级的美，来自材质的诚实、比例的耐心，以及与人相处时的松弛感。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#series">浏览韩馨菲系列</a>
+          <a class="btn btn-ghost" href="#about">了解品牌理念</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>9 年</strong><span>品牌持续打磨</span></div>
+          <div><strong>46 款</strong><span>在售核心单品</span></div>
+          <div><strong>12 城</strong><span>线下体验空间</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80" alt="韩馨菲生活方式美学主题画面：浅色系服饰陈列与柔和光线下的陈列空间" loading="eager" width="900" height="1125">
+      </figure>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="false">
+    <div class="wrap">
+      <ul>
+        <li>原创设计</li>
+        <li>小批量生产</li>
+        <li>可追溯面料</li>
+        <li>会员专属体验</li>
+        <li>线下试穿空间</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">品牌理念</span>
+        <h2>韩馨菲在坚持什么</h2>
+        <p>与其追逐潮流，韩馨菲更愿意花时间做一件十年后依然愿意穿、愿意用的东西。这份坚持，贯穿在面料选择、版型推敲与每一次沟通里。</p>
+      </div>
+      <div class="about-grid">
+        <figure class="about-figure reveal">
+          <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1000&q=80" alt="韩馨菲品牌理念展示：设计工作室内的面料色卡与手作样品" loading="lazy" width="1000" height="688">
+        </figure>
+        <div class="about-text reveal">
+          <h3>以材质为先的诚实美学</h3>
+          <p>韩馨菲的每一季开发，都从一块面料开始。我们倾向于选择<span class="hl">棉、麻、羊毛与再生纤维</span>等可追溯材料，宁可牺牲一点成衣效率，也要让穿着者在皮肤接触的第一秒就能分辨出用心与否。这种克制的选择标准，正是韩馨菲品牌理念最直接的表达。</p>
+          <h3>为真实生活场景而设计</h3>
+          <p>通勤、周末、出差、家庭聚会——韩馨菲的所有单品都对应一个具体场景。我们不做只能挂着的衣服，也不做只适合拍照的器物。版型在真实身体上反复试穿修改，尺寸策略覆盖更宽的身形区间，让不同年龄与体态的人都能找到合身的答案。</p>
+          <h3>长期主义的品牌节奏</h3>
+          <p>相比快速上新，韩馨菲选择小批量、长周期的方式推进。每款单品经历从打样到量产的数轮调整，销售周期拉长，返修与补货留有空间。我们希望顾客买回的是可以长期使用的伙伴，而不是季节结束就要被替换的消耗品。</p>
+          <div class="facts">
+            <div class="fact"><strong>9 年</strong><span>品牌沉淀时间</span></div>
+            <div class="fact"><strong>46 款</strong><span>在售核心单品</span></div>
+            <div class="fact"><strong>12 城</strong><span>线下体验空间</span></div>
+            <div class="fact"><strong>98%</strong><span>面料可追溯率</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="series" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">产品系列</span>
+        <h2>韩馨菲生活方式美学产品一览</h2>
+        <p>服饰配饰、香氛家居与出行器物三条线索并行，你可以按标签筛选，也可以直接输入关键词查找。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="按系列筛选">
+          <button class="chip on" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="wear" type="button">服饰</button>
+          <button class="chip" data-cat="accessory" type="button">配饰</button>
+          <button class="chip" data-cat="home" type="button">香氛家居</button>
+          <button class="chip" data-cat="travel" type="button">出行器物</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索韩馨菲单品，如 羊毛" aria-label="搜索产品">
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card reveal" data-cat="wear" data-keywords="羊毛 大衣 秋冬 通勤">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80" alt="韩馨菲羊毛混纺长款大衣，燕麦色廓形，适合通勤与秋冬日常" loading="lazy" width="800" height="600">
+            <span class="card-tag">服饰</span>
+          </div>
+          <div class="card-body">
+            <h3>燕麦色羊毛混纺长大衣</h3>
+            <p>双面呢工艺，落肩廓形留出内搭空间，适合城市通勤与秋冬出差。袖长与衣长提供三种规格，兼顾不同身形。</p>
+            <div class="card-foot">
+              <span class="meta">2026 秋冬</span>
+              <span class="icons">
+                <button class="ico-btn like-btn" type="button" aria-label="点赞 燕麦色羊毛混纺长大衣"><span class="heart">♡</span><span class="num">128</span></button>
+                <button class="ico-btn save-btn" type="button" aria-label="收藏 燕麦色羊毛混纺长大衣"><span class="star">☆</span><span>收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="home" data-keywords="香薰 香氛 家居 雪松 烛">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=800&q=80" alt="韩馨菲雪松黑茶香氛蜡烛，玻璃杯装与木质烛芯，放置于木质桌面" loading="lazy" width="800" height="600">
+            <span class="card-tag">香氛家居</span>
+          </div>
+          <div class="card-body">
+            <h3>雪松黑茶香氛蜡烛</h3>
+            <p>前调柑橘与乌龙茶，中调雪松与鸢尾，尾调琥珀与白麝香。大豆蜡配方，燃烧约 48 小时，适合客厅与书房。</p>
+            <div class="card-foot">
+              <span class="meta">香氛线</span>
+              <span class="icons">
+                <button class="ico-btn like-btn" type="button" aria-label="点赞 雪松黑茶香氛蜡烛"><span class="heart">♡</span><span class="num">96</span></button>
+                <button class="ico-btn save-btn" type="button" aria-label="收藏 雪松黑茶香氛蜡烛"><span class="star">☆</span><span>收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="accessory" data-keywords="包 托特 通勤 皮革">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80" alt="韩馨菲软斜纹莱赛尔托特包，雾绿色，日常通勤背负展示" loading="lazy" width="800" height="600">
+            <span class="card-tag">配饰</span>
+          </div>
+          <div class="card-body">
+            <h3>雾绿软斜纹托特包</h3>
+            <p>轻量结构，可容纳 14 英寸笔记本；内部分区清晰，肩带加宽减压。配色取自雨后苔痕，耐看也耐脏。</p>
+            <div class="card-foot">
+              <span class="meta">配饰线</span>
+              <span class="icons">
+                <button class="ico-btn like-btn" type="button" aria-label="点赞 雾绿软斜纹托特包"><span class="heart">♡</span><span class="num">154</span></button>
+                <button class="ico-btn save-btn" type="button" aria-label="收藏 雾绿软斜纹托特包"><span class="star">☆</span><span>收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="wear" data-keywords="衬衫 棉 亚麻 春夏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1564257577204-2ff10f1c7b16?auto=format&fit=crop&w=800&q=80" alt="韩馨菲水洗亚麻宽松衬衫，浅蓝灰色，悬挂于木质衣架" loading="lazy" width="800" height="600">
+            <span class="card-tag">服饰</span>
+          </div>
+          <div class="card-body">
+            <h3>水洗亚麻宽松衬衫</h3>
+            <p>亚麻棉混纺，经成品水洗降低僵硬感。V 领开合与后背褶裥处理让透气性更好，适合换季叠穿。</p>
+            <div class="card-foot">
+              <span class="meta">2026 春夏</span>
+              <span class="icons">
+                <button class="ico-btn like-btn" type="button" aria-label="点赞 水洗亚麻宽松衬衫"><span class="heart">♡</span><span class="num">87</span></button>
+                <button class="ico-btn save-btn" type="button" aria-label="收藏 水洗亚麻宽松衬衫"><span class="star">☆</span><span>收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="home" data-keywords="被 床品 棉 家居">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80" alt="韩馨菲水洗棉四件套，雾蓝色床品，铺陈于卧室自然光下" loading="lazy" width="800" height="600">
+            <span class="card-tag">香氛家居</span>
+          </div>
+          <div class="card-body">
+            <h3>雾蓝水洗棉四件套</h3>
+            <p>经两次预缩处理，面料柔软且不易变形。配色取自清晨薄雾，耐洗度经过 40 次家用水洗测试。</p>
+            <div class="card-foot">
+              <span class="meta">家居线</span>
+              <span class="icons">
+                <button class="ico-btn like-btn" type="button" aria-label="点赞 雾蓝水洗棉四件套"><span class="heart">♡</span><span class="num">112</span></button>
+                <button class="ico-btn save-btn" type="button" aria-label="收藏 雾蓝水洗棉四件套"><span class="star">☆</span><span>收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="travel" data-keywords="旅行 箱 收纳 出行">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80" alt="韩馨菲轻量出行收纳套装，包含洗漱袋与分装袋，摆放在行李箱上" loading="lazy" width="800" height="600">
+            <span class="card-tag">出行器物</span>
+          </div>
+          <div class="card-body">
+            <h3>轻量出行收纳套装</h3>
+            <p>四件组合覆盖短途出差，面料防水易清洁。折叠后仅占随身包一小角，是韩馨菲出行器物线的常青款。</p>
+            <div class="card-foot">
+              <span class="meta">出行线</span>
+              <span class="icons">
+                <button class="ico-btn like-btn" type="button" aria-label="点赞 轻量出行收纳套装"><span class="heart">♡</span><span class="num">73</span></button>
+                <button class="ico-btn save-btn" type="button" aria-label="收藏 轻量出行收纳套装"><span class="star">☆</span><span>收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的韩馨菲单品，换个关键词试试，例如“羊毛”或“香氛”。</p>
+    </div>
+  </section>
+
+  <section class="section" id="craft">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">工艺细节</span>
+        <h2>一件韩馨菲单品要经过多少道推敲</h2>
+        <p>从第一版纸样到最终交付，我们把过程拆成四步。每一步都有人签字确认，也允许推翻重来。</p>
+      </div>
+      <div class="split">
+        <figure class="split-figure reveal">
+          <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=900&q=80" alt="韩馨菲工艺细节：打版台前的纸样裁剪与缝纫细节特写" loading="lazy" width="900" height="720">
+        </figure>
+        <div class="reveal">
+          <p>韩馨菲在工艺上有一套相对固执的标准。我们不追求复杂装饰，而把力气用在缝份宽度、扣位间距、里布贴合这些看不见的地方。因为一件单品是否耐穿，往往由这些细节决定。</p>
+          <ol class="steps">
+            <li><strong>版型推敲</strong><span>在三种不同体型的试穿者身上反复调整肩线、袖笼与腰节，确保活动时没有拉扯感。</span></li>
+            <li><strong>面料测试</strong><span>对每批面料进行缩水率、色牢度与起球测试，数据不合格即退回供应商。</span></li>
+            <li><strong>小批量试产</strong><span>首批仅生产少量，进入内部试用两周，收集真实反馈后再决定是否放量。</span></li>
+            <li><strong>售后延展</strong><span>提供免费修补与纽扣替换服务，让单品的生命周期得以延长，减少不必要的替换。</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">品牌动态</span>
+        <h2>韩馨菲近期资讯与活动</h2>
+        <p>关于新品发布、线下空间与会员活动的记录，持续更新。</p>
+      </div>
+      <ul class="timeline">
+        <li class="reveal">
+          <time datetime="2026-11-18">2026.11.18</time>
+          <h3>韩馨菲秋冬系列「静水」完成第二轮补货</h3>
+          <p>应会员需求，燕麦色羊毛混纺长大衣与雾蓝水洗棉四件套追加投产。补货批次沿用同一面料批次，确保色差控制在可接受范围内。</p>
+        </li>
+        <li class="reveal">
+          <time datetime="2026-10-09">2026.10.09</time>
+          <h3>杭州体验空间完成陈列升级</h3>
+          <p>新的陈列以自然光与低饱和木色为主，增设试穿镜位与面料触摸区，顾客可以更直观地比较不同克重的棉麻手感。</p>
+        </li>
+        <li class="reveal">
+          <time datetime="2026-09-21">2026.09.21</time>
+          <h3>韩馨菲香氛线新增「雨后青苔」小样套装</h3>
+          <p>五支 2ml 香氛小样组成便携套装，方便先试香再决定正装。会员可用积分兑换，也作为线下活动的伴手礼物。</p>
+        </li>
+        <li class="reveal">
+          <time datetime="2026-08-05">2026.08.05</time>
+          <h3>会员社群开启「衣橱整理」线上分享</h3>
+          <p>由品牌造型顾问与会员共同梳理基础单品清单，讨论如何用更少的数量覆盖通勤、休闲与正式场合，减少冲动购买。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="member reveal">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#f2e6d8">会员社群</span>
+          <h2>加入韩馨菲会员，先试再选</h2>
+          <p>会员不是折扣群，而是一群愿意把生活过细的人。我们会定期分享搭配思路、材质养护与线下活动信息，也认真听取每一条反馈。</p>
+          <form class="form-row" id="joinForm" novalidate>
+            <input type="email" id="joinEmail" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+            <button class="btn" type="submit">申请加入</button>
+          </form>
+          <p class="form-note">提交即表示同意接收韩馨菲的会员资讯，可随时取消订阅。</p>
+        </div>
+        <div class="perks">
+          <div class="perk"><b>先试后买</b><span>新品上线前邀请部分会员参与试用，反馈会直接影响最终版型与配色。</span></div>
+          <div class="perk"><b>专属修补</b><span>会员享终身修补与纽扣替换服务，让喜欢的单品用得更久。</span></div>
+          <div class="perk"><b>线下优先</b><span>体验空间的新品预览与小型分享会，会员报名优先。</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于韩馨菲的常见疑问</h2>
+        <p>后台高频提问整理如下，如果没有找到答案，可以通过页面底部的联系方式与品牌顾问沟通。</p>
+      </div>
+      <div class="faq" id="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">韩馨菲的单品为什么价格跨度较大？</button>
+          <div class="faq-a"><p>价格差异主要来自面料成本与工艺复杂度。天然纤维含量高、经过多次水洗或双面呢工艺的单品，开发周期更长，报废率也更高；基础款则尽量控制成本。我们在每个产品页标注面料成分与工艺说明，方便按需选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何选择合适的尺码？</button>
+          <div class="faq-a"><p>每个单品页都会给出测量数据与建议身高体重区间。若处于两个尺码之间，偏宽松版型建议选小一码，合身版型建议选大一码。线下体验空间可以试穿，线上也支持首次退换免运费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">香氛类产品的留香时间与使用建议？</button>
+          <div class="faq-a"><p>蜡烛建议每次燃烧 2 小时以上，首次燃烧需让表层完全融化以避免隧道效应。扩香类产品在 20 平方米左右的房间使用体验最佳，避免直接接触皮肤与儿童可及位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">韩馨菲支持哪些售后与修补服务？</button>
+          <div class="faq-a"><p>购买后提供免费修补与纽扣替换服务，周期通常为 7 到 15 个工作日。人为损坏可付费修复，具体方案由顾问评估后告知。会员还可享受寄修往返运费减免。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员资讯会不会过于频繁？</button>
+          <div class="faq-a"><p>我们每月最多发送两次邮件，内容以新品说明、养护知识与活动信息为主。如果不想继续接收，可以随时在邮件底部一键取消，不影响已下单的售后权益。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voices" style="background:var(--paper);border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">会员声音</span>
+        <h2>他们这样使用韩馨菲</h2>
+        <p>来自会员的真实反馈，关于穿着体验、家居搭配与长期使用的感受。</p>
+      </div>
+      <div class="comments">
+        <div class="comment-list" id="commentList">
+          <div class="comment" data-extra="0">
+            <div class="comment-head"><span class="avatar">周</span><strong>周女士</strong><time datetime="2026-11-26">2026-11-26</time></div>
+            <p>买了燕麦色大衣两年，肩线和袖口都没有变形。冬天出差卷起来塞进箱子也扛得住，回来挂一晚就恢复。</p>
+          </div>
+          <div class="comment" data-extra="0">
+            <div class="comment-head"><span class="avatar">林</span><strong>林先生</strong><time datetime="2026-11-20">2026-11-20</time></div>
+            <p>给家里换了雾蓝水洗棉四件套，颜色比页面显示的更耐看，洗过几次没有起球，睡眠感受明显提升。</p>
+          </div>
+          <div class="comment" data-extra="0">
+            <div class="comment-head"><span class="avatar">陈</span><strong>陈同学</strong><time datetime="2026-11-12">2026-11-12</time></div>
+            <p>香氛小样套装很实用，先试后买避免了踩雷。雪松黑茶那支放在书房，工作的时候气味很安静。</p>
+          </div>
+          <div class="comment is-extra" hidden>
+            <div class="comment-head"><span class="avatar">吴</span><strong>吴女士</strong><time datetime="2026-11-08">2026-11-08</time></div>
+            <p>会员的修补服务真的解决了大问题，包带的走线断了寄回去处理得很细致，拉链也顺手修好了。</p>
+          </div>
+          <div class="comment is-extra" hidden>
+            <div class="comment-head"><span class="avatar">何</span><strong>何先生</strong><time datetime="2026-11-02">2026-11-02</time></div>
+            <p>出行收纳套装的防水表现不错，短途出差四件刚好，洗漱用品分装之后行李箱清爽了很多。</p>
+          </div>
+        </div>
+        <div class="toggle-comments">
+          <button class="btn btn-ghost" id="moreComments" type="button">展开更多会员反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>韩馨菲</h4>
+        <p>专注生活方式美学的原创品牌，围绕服饰配饰、香氛家居与会员社群构建完整体验。在克制中，把日子过成想要的样子。</p>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#series">产品系列</a></li>
+          <li><a href="#craft">工艺细节</a></li>
+          <li><a href="#news">品牌动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">会员社群</a></li>
+          <li><a href="#voices">会员声音</a></li>
+          <li><button class="ico-btn" id="copyLink" type="button" style="color:#a9b6c4;border-color:rgba(255,255,255,.2)">复制本页链接</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@hanxifei.example.com</li>
+          <li>社群顾问：工作日 10:00 - 19:00</li>
+          <li><button class="ico-btn" id="openSubmit" type="button" style="color:#a9b6c4;border-color:rgba(255,255,255,.2)">投稿与建议</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 韩馨菲 HANXINFEI · 生活方式美学品牌</span>
+      <span>内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">投稿与建议</h3>
+    <p>欢迎分享你与韩馨菲的使用体验或改进建议，我们会认真阅读每一条内容。</p>
+    <input type="text" id="modalName" placeholder="你的称呼" aria-label="称呼">
+    <textarea id="modalText" placeholder="写下你的想法" aria-label="内容"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel" type="button">取消</button>
+      <button class="btn" id="modalSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Active nav on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncActive(){
+    var pos = window.scrollY + 120, current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+
+  /* ---------- Reveal on scroll ---------- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    reveals.forEach(function(el, i){
+      el.style.transitionDelay = (i % 4) * 60 + 'ms';
+      io.observe(el);
+    });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- Filter + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyState = document.getElementById('emptyState');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- Like / Save ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var heart = btn.querySelector('.heart');
+      var on = btn.classList.toggle('liked');
+      var val = parseInt(num.textContent, 10) || 0;
+      num.textContent = on ? val + 1 : Math.max(0, val - 1);
+      heart.textContent = on ? '♥' : '♡';
+      if(on) showToast('已点赞，感谢你的认可');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var look = btn.querySelector('.star');
+      var label = btn.lastElementChild;
+      var on = btn.classList.toggle('saved');
+      look.textContent = on ? '★' : '☆';
+      label.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* ---------- Comments expand ---------- */
+  var moreBtn = document.getElementById('moreComments');
+  var extra = Array.prototype.slice.call(document.querySelectorAll('.comment.is-extra'));
+  var expanded = false;
+  moreBtn.addEventListener('click', function(){
+    expanded = !expanded;
+    extra.forEach(function(c){ c.hidden = !expanded; });
+    moreBtn.textContent = expanded ? '收起会员反馈' : '展开更多会员反馈';
+  });
+
+  /* ---------- Join form ---------- */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (joinEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      showToast('请填写有效的邮箱地址');
+      joinEmail.focus();
+      return;
+    }
+    joinEmail.value = '';
+    showToast('申请已提交，顾问会尽快与你联系');
+  });
+
+  /* ---------- Copy link ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- Modal ---------- */
+  var modal = document.getElementById('modal');
+  var openBtn = document.getElementById('openSubmit');
+  var cancelBtn = document.getElementById('modalCancel');
+  var submitBtn = document.getElementById('modalSubmit');
+  var modalText = document.getElementById('modalText');
+  var modalName = document.getElementById('modalName');
+  openBtn.addEventListener('click', function(){ modal.classList.add('show'); modalName.focus(); });
+  cancelBtn.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('show'); });
+  submitBtn.addEventListener('click', function(){
+    if(!modalText.value.trim()){ showToast('请先填写内容'); modalText.focus(); return; }
+    modalText.value = ''; modalName.value = '';
+    modal.classList.remove('show');
+    showToast('已收到你的反馈，感谢参与');
+  });
+
+  /* ---------- To top ---------- */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+    syncActive();
+  }, {passive:true});
+  syncActive();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美亚传媒_品牌整合营销机构_内容创意与媒体投放</title>
+<meta name="description" content="美亚传媒是专注品牌整合营销的传播机构，提供内容创意策划、短视频制作、媒体投放与全域公关服务,助力品牌长效增长与口碑沉淀。">
+<meta name="keywords" content="美亚传媒,品牌整合营销,内容创意,媒体投放,短视频制作,公关传播">
+<meta name="theme-color" content="#0f2a4a">
+<meta property="og:title" content="美亚传媒_品牌整合营销机构_内容创意与媒体投放">
+<meta property="og:description" content="美亚传媒专注品牌整合营销，提供内容创意、短视频制作、媒体投放与公关传播服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f2a4a;
+  --brand-2:#1c6e8c;
+  --accent:#e0a03c;
+  --ink:#1a2430;
+  --muted:#5b6a7d;
+  --line:#d8e0ea;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,42,74,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);font-weight:800;letter-spacing:.01em}
+h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:700}
+h3{font-size:clamp(1.08rem,2vw,1.3rem);font-weight:700}
+p{margin:0 0 1em}
+.container{width:min(1180px,92%);margin:0 auto}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(15,42,74,.96);
+  backdrop-filter:blur(8px);
+  color:#fff;
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.28rem;font-weight:800;letter-spacing:.06em;color:#fff;display:flex;align-items:center;gap:.5rem}
+.logo .mark{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#f2c978);display:inline-block}
+.nav-links{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+.nav-links a{padding:.35rem .1rem;border-bottom:2px solid transparent;transition:border-color .25s,color .25s}
+.nav-links a:hover,.nav-links a:focus-visible{border-color:var(--accent);color:#ffd694;outline:none}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.4);
+  color:#fff;border-radius:8px;padding:.32rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(115deg,#0f2a4a 0%,#143a63 55%,#1c6e8c 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,160,60,.32),transparent 45%);
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:4.2rem 0 4.6rem}
+.hero .eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.16em;color:#ffd694;border:1px solid rgba(255,214,148,.5);border-radius:999px;padding:.22rem .8rem;margin-bottom:1rem}
+.hero p.lead{font-size:1.06rem;color:#dbe7f2;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#16283a}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,160,60,.4);outline:none}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12);outline:none}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(4px);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;text-align:center;margin-top:1rem}
+.hero-stats .num{font-size:1.5rem;font-weight:800;color:#ffd694;display:block}
+.hero-stats .lbl{font-size:.78rem;color:#c9d9e8}
+
+/* 通用 section */
+section{padding:3.6rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .tag{color:var(--brand-2);font-weight:700;font-size:.86rem;letter-spacing:.12em}
+.section-head p{color:var(--muted);margin-top:.5rem}
+
+/* 服务网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);border-color:var(--brand-2);box-shadow:0 14px 32px rgba(15,42,74,.14)}
+.card .ico{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#e8f1f7,#cfe3ef);display:grid;place-items:center;font-size:1.3rem;margin-bottom:.9rem}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:0}
+
+/* 案例 */
+.case-card{overflow:hidden;padding:0}
+.case-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .45s}
+.case-card:hover img{transform:scale(1.05)}
+.case-body{padding:1.2rem 1.3rem 1.4rem}
+.case-body h3{margin-bottom:.4rem}
+.case-body p{font-size:.93rem;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}
+.chip{font-size:.76rem;padding:.18rem .68rem;border-radius:999px;background:#eef4f9;color:var(--brand-2);border:1px solid #d5e5f0}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;cursor:pointer;color:var(--muted);transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;color:var(--muted);padding:1rem 0;font-size:.95rem}
+.empty-tip.show{display:block}
+
+/* 数据板块 */
+.metrics{background:linear-gradient(180deg,#ffffff,#eef4f9);border-block:1px solid var(--line)}
+.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.metric{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .8rem}
+.metric strong{display:block;font-size:1.9rem;color:var(--brand);font-weight:800}
+.metric span{font-size:.86rem;color:var(--muted)}
+
+/* 资讯列表 */
+.news-item{
+  display:grid;grid-template-columns:96px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;margin-bottom:.9rem;transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.news-date{font-weight:700;color:var(--brand-2);font-size:.9rem}
+.news-item h3{font-size:1.02rem;margin:0 0 .2rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+  cursor:pointer;font-size:.85rem;color:var(--muted);transition:all .2s;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--accent);color:#a8751c}
+.like-btn[data-liked="true"]{background:#fff3e0;border-color:var(--accent);color:#a8751c;font-weight:700}
+
+/* 团队 */
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.member{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-align:center;padding-bottom:1.2rem;transition:box-shadow .25s,transform .25s}
+.member:hover{box-shadow:0 14px 30px rgba(15,42,74,.13);transform:translateY(-3px)}
+.member img{aspect-ratio:1/1;object-fit:cover}
+.member h3{margin:1rem .6rem .2rem;font-size:1.05rem}
+.member .role{color:var(--brand-2);font-size:.85rem;margin-bottom:.5rem}
+.member p{font-size:.9rem;color:var(--muted);padding:0 1rem;margin:0}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2)}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--muted);font-size:.94rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#0f2a4a,#1c6e8c);color:#fff;border-radius:20px;
+  padding:2.4rem;display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;
+  margin:0 auto;
+}
+.cta p{color:#d6e4f0;margin:0}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+
+/* 页脚 */
+.site-footer{background:#0c2039;color:#b9cadb;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:#ffd694;outline:none}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;color:#8ea3b8;font-size:.84rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
+
+/* 悬浮按钮 & Toast */
+.fab{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;display:flex;flex-direction:column;gap:.6rem;
+}
+.fab button{
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 8px 20px rgba(15,42,74,.3);
+  transition:transform .2s,background .2s;
+}
+.fab button:hover{transform:translateY(-3px);background:var(--brand-2)}
+.fab button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.toast{
+  position:fixed;left:50%;bottom:6rem;transform:translate(-50%,20px);
+  background:#12293f;color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0}
+  .grid-3,.team-grid{grid-template-columns:repeat(2,1fr)}
+  .metric-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr;text-align:left}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:#0f2a4a;
+    border-top:1px solid rgba(255,255,255,.15);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-links.open{max-height:420px}
+  .nav-links li{border-bottom:1px solid rgba(255,255,255,.1)}
+  .nav-links a{display:block;padding:.85rem 5%}
+  .site-header{position:sticky}
+  .nav-wrap{position:relative}
+  .grid-3,.grid-2,.team-grid,.footer-grid{grid-template-columns:1fr}
+  .metric-grid{grid-template-columns:repeat(2,1fr)}
+  .news-item{grid-template-columns:1fr;gap:.5rem}
+  .hero{padding-top:0}
+  section{padding:2.6rem 0}
+  .cta{padding:1.7rem}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr;text-align:left}
+  .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="mark" aria-hidden="true"></span>美亚传媒</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#cases">精选案例</a></li>
+        <li><a href="#metrics">成效数据</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#team">团队视野</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">品牌整合营销 · 内容驱动增长</span>
+        <h1 id="heroTitle">美亚传媒：让品牌被看见，也被记住</h1>
+        <p class="lead">美亚传媒深耕品牌整合营销多年，以内容创意为内核，串联策略咨询、短视频制作、媒体投放与全域公关，为消费、科技、文旅与健康等行业客户提供可衡量、可持续的传播解决方案。我们相信，好的传播不是一次爆发，而是品牌资产的长期复利。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约品牌诊断</a>
+          <a class="btn btn-ghost" href="#cases">查看代表案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="num">12 年</span><span class="lbl">行业深耕经验</span></div>
+          <div><span class="num">380+</span><span class="lbl">服务品牌项目</span></div>
+          <div><span class="num">26 亿</span><span class="lbl">内容累计曝光</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>本年度传播主张</h3>
+        <p style="color:#dbe7f2;font-size:.95rem;margin-bottom:.9rem">从“声量”走向“回响”——美亚传媒以人群洞察为起点，用有温度的内容连接品牌与用户，让每一次投放都能沉淀为可复用的品牌资产。</p>
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="美亚传媒团队成员在会议室进行品牌传播策略讨论" loading="lazy" width="900" height="600" style="border-radius:10px">
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">CORE SERVICES</span>
+        <h2 id="servicesTitle">美亚传媒的核心服务矩阵</h2>
+        <p>围绕品牌全生命周期，美亚传媒构建四大能力模块，既可独立交付，也能组合成一体化整合营销方案，帮助品牌在复杂媒介环境中保持清晰一致的表达。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>品牌策略与定位</h3>
+          <p>通过人群调研、竞争扫描与品牌资产评估，输出差异化定位、传播主线和年度节奏规划。美亚传媒的策略团队强调可落地，每一份定位报告都配套可执行的传播地图与关键节点。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>内容创意与短视频</h3>
+          <p>覆盖脚本策划、视觉设计、拍摄执行与后期制作。从品牌 TVC、产品种草短片到直播间素材包，美亚传媒以工业化流程保证内容质感与交付效率，适配多平台分发需求。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📡</div>
+          <h3>媒体投放与分发</h3>
+          <p>整合社交平台、信息流、达人矩阵与户外媒介资源，基于数据模型进行组合投放与实时调优。美亚传媒帮助品牌用更合理的预算触达更精准的人群。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📣</div>
+          <h3>全域公关与口碑</h3>
+          <p>围绕新品发布、品牌升级与重大节点组织传播战役，协同媒体关系、内容种草与用户运营，构建正面口碑场域，并配套舆情监测与危机应对预案。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📊</div>
+          <h3>数据洞察与效果复盘</h3>
+          <p>建立以曝光、互动、搜索与转化为主线的指标体系，输出周期性复盘报告。美亚传媒坚持用数据说话，让每一轮投入都有清晰的优化方向。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>长期品牌陪跑</h3>
+          <p>为成长型品牌提供年度顾问式服务，参与季度传播规划、内容审校与团队培训，持续沉淀品牌语言体系与视觉资产，减少内部沟通成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">SELECTED WORKS</span>
+        <h2 id="casesTitle">精选案例：不同行业里的美亚传媒身影</h2>
+        <p>以下为美亚传媒近年参与的代表性项目，方向涵盖消费升级、科技创新、文旅目的地与健康生活方式。使用下方标签与搜索框可快速筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="caseSearch" placeholder="搜索案例关键词，如：新品、短视频、文旅" aria-label="搜索案例">
+        <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-tag="消费" aria-pressed="false">消费</button>
+        <button class="tag-btn" data-tag="科技" aria-pressed="false">科技</button>
+        <button class="tag-btn" data-tag="文旅" aria-pressed="false">文旅</button>
+        <button class="tag-btn" data-tag="健康" aria-pressed="false">健康</button>
+      </div>
+
+      <div class="grid grid-3" id="caseGrid">
+        <article class="card case-card" data-tag="消费">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="美亚传媒为消费品牌策划的新品发布快闪店现场" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <h3>新茶饮品牌年度新品战役</h3>
+            <p>美亚传媒以“季节限定”为主线策划 12 轮上新传播，配合达人试饮短视频与城市快闪，全年内容曝光突破 3.2 亿。</p>
+            <div class="chips"><span class="chip">消费</span><span class="chip">新品发布</span><span class="chip">短视频</span></div>
+          </div>
+        </article>
+        <article class="card case-card" data-tag="科技">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="科技硬件品牌产品拍摄与媒体沟通会现场" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <h3>智能硬件品牌全球化发布</h3>
+            <p>围绕海外展会节点，美亚传媒统筹中文与英文双语内容，制作产品功能演绎短片，并在多平台同步分发，助力品牌完成渠道沟通。</p>
+            <div class="chips"><span class="chip">科技</span><span class="chip">媒体投放</span><span class="chip">公关传播</span></div>
+          </div>
+        </article>
+        <article class="card case-card" data-tag="文旅">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="文旅目的地城市宣传片拍摄的海岸风景" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <h3>滨海城市文旅形象焕新</h3>
+            <p>美亚传媒为目的地打造系列城市短片与旅行 vlog 生态，联动本地商家推出打卡路线，社交话题累计阅读超过 1.8 亿。</p>
+            <div class="chips"><span class="chip">文旅</span><span class="chip">内容创意</span><span class="chip">话题营销</span></div>
+          </div>
+        </article>
+        <article class="card case-card" data-tag="健康">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="健康生活方式品牌线下体验活动中的用户交流场景" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <h3>健康生活方式品牌口碑建设</h3>
+            <p>以真实用户故事为核心，美亚传媒搭建内容共创机制，沉淀 200 余篇深度图文与短视频，帮助品牌建立可信赖的专业形象。</p>
+            <div class="chips"><span class="chip">健康</span><span class="chip">口碑</span><span class="chip">用户共创</span></div>
+          </div>
+        </article>
+        <article class="card case-card" data-tag="消费">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="消费品牌直播电商带货场景与运营团队协作" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <h3>家居品牌直播电商内容包</h3>
+            <p>美亚传媒设计标准化直播脚本与场景化素材库，配合阶段性投流策略，帮助客户在三个月内完成直播间内容体系升级。</p>
+            <div class="chips"><span class="chip">消费</span><span class="chip">直播</span><span class="chip">内容资产</span></div>
+          </div>
+        </article>
+        <article class="card case-card" data-tag="科技">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="科技企业年会与员工共创传播活动的现场" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <h3>SaaS 企业雇主品牌传播</h3>
+            <p>美亚传媒以技术团队故事与研发日常为素材，构建雇主品牌内容栏目，提升行业人才心智，并联动校园招聘节点集中发声。</p>
+            <div class="chips"><span class="chip">科技</span><span class="chip">雇主品牌</span><span class="chip">内容栏目</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的案例，试试换个关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <section id="metrics" class="metrics" aria-labelledby="metricsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">RESULTS</span>
+        <h2 id="metricsTitle">用数据看见美亚传媒的传播成效</h2>
+        <p>传播的价值需要被度量。美亚传媒在项目执行中建立统一的数据看板，从内容生产到媒介分发全过程留痕，让品牌方清楚知道钱花在哪里、效果来自哪里。</p>
+      </div>
+      <div class="metric-grid">
+        <div class="metric"><strong>96%</strong><span>项目按期交付率</span></div>
+        <div class="metric"><strong>4.6×</strong><span>平均互动率提升</span></div>
+        <div class="metric"><strong>72h</strong><span>紧急传播响应机制</span></div>
+        <div class="metric"><strong>300+</strong><span>长期合作媒介资源</span></div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--muted);font-size:.95rem">在过往项目中，美亚传媒持续优化内容与投放的匹配度：通过小规模测试确定内容方向，再逐步放大优质素材，既控制预算风险，也让优质内容获得更长生命周期。对于需要快速响应的节点营销，美亚传媒设有专项小组，可在 72 小时内完成从创意确认到渠道分发的全流程。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">INSIGHTS</span>
+        <h2 id="newsTitle">行业观察与美亚传媒动态</h2>
+        <p>传播环境持续变化，美亚传媒定期整理一线执行中的观察与判断，与品牌同行分享内容趋势、媒介效率与用户沟通方式的最新思考。</p>
+      </div>
+
+      <div id="newsList">
+        <article class="news-item">
+          <span class="news-date">2026-11-18</span>
+          <div>
+            <h3>内容分层：品牌如何用三类素材覆盖不同决策阶段</h3>
+            <p>美亚传媒在多个项目中发现，认知层、比较层与决策层需要的素材逻辑差异明显。把预算按层级分配，往往比集中投放爆款素材更稳定。</p>
+          </div>
+          <button class="like-btn" data-liked="false" data-base="128">👍 128</button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-10-29</span>
+          <div>
+            <h3>短视频不是越长越好：30 秒内的信息浓度设计</h3>
+            <p>从完播率数据看，前 3 秒的信息密度决定了大部分内容的分发上限。美亚传媒建议品牌在脚本阶段就明确单一主张，避免一支片子讲太多事。</p>
+          </div>
+          <button class="like-btn" data-liked="false" data-base="96">👍 96</button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-09-22</span>
+          <div>
+            <h3>文旅目的地传播：从“打卡”到“留下来”的内容升级</h3>
+            <p>单一地标影像已难以形成记忆点。美亚传媒在目的地项目中尝试加入本地生活细节与人物故事，帮助游客形成更完整的旅行预期。</p>
+          </div>
+          <button class="like-btn" data-liked="false" data-base="154">👍 154</button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-08-15</span>
+          <div>
+            <h3>品牌危机沟通的三个前置动作</h3>
+            <p>舆情响应速度很重要，但更关键的是日常积累。美亚传媒建议品牌提前梳理常见质疑点、准备事实材料，并明确统一对外口径的责任人。</p>
+          </div>
+          <button class="like-btn" data-liked="false" data-base="87">👍 87</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" aria-labelledby="teamTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">OUR PEOPLE</span>
+        <h2 id="teamTitle">美亚传媒的团队视野</h2>
+        <p>美亚传媒的核心团队来自品牌、媒体与内容制作一线，既有甲方的品牌管理经验，也熟悉媒介侧的运作逻辑，因此能在创意与执行之间保持务实平衡。</p>
+      </div>
+      <div class="team-grid">
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=600&q=70" alt="美亚传媒品牌策略负责人工作肖像" loading="lazy" width="600" height="600">
+          <h3>林知远</h3>
+          <p class="role">品牌策略负责人</p>
+          <p>曾服务多个消费品与科技品牌，擅长从用户洞察出发梳理品牌叙事，主张策略要能落到每一支内容上。</p>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=70" alt="美亚传媒内容创意总监工作肖像" loading="lazy" width="600" height="600">
+          <h3>苏映雪</h3>
+          <p class="role">内容创意总监</p>
+          <p>拥有十年以上影视与短视频制作经验，擅长用克制的镜头语言表达品牌情绪，重视脚本阶段的逻辑推敲。</p>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=70" alt="美亚传媒媒介投放负责人工作肖像" loading="lazy" width="600" height="600">
+          <h3>陈柏安</h3>
+          <p class="role">媒介投放负责人</p>
+          <p>熟悉多平台投放规则与数据口径，关注预算效率与素材匹配度，坚持每一笔投放都要有可回溯的依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于美亚传媒的常见问题</h2>
+        <p>以下是我们与品牌客户沟通中经常被问到的问题，若仍有疑问，欢迎通过页面底部的联系方式与我们进一步交流。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">美亚传媒主要服务哪类客户？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>美亚传媒服务的客户覆盖消费品、科技、文旅、健康生活方式等行业，既有处于成长期的初创品牌，也有需要焕新形象的成熟企业。我们通常建议品牌先明确当前阶段的核心传播目标，再决定服务组合。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">合作流程是怎样的？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>一般分为需求沟通、品牌诊断、方案提案、执行排期与效果复盘五个阶段。美亚传媒会在项目启动前确认目标、预算与关键时间节点，并在执行过程中保持周度进度同步，确保信息透明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以只做内容制作，不涉及媒介投放吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>完全可以。美亚传媒的四大服务模块支持独立交付，客户可根据自身团队能力灵活选择。若只需要短视频制作或品牌视觉内容，我们也会按照内容制作的标准流程完成交付，并附上分发建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">项目周期通常多长？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>单次内容制作的周期通常在 2 至 4 周；整合营销项目的周期一般为 2 至 6 个月；长期陪跑类合作以年度为单位。具体周期取决于内容体量、审批流程与拍摄排期，美亚传媒会在提案阶段给出明确的时间表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何评估传播效果？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>美亚传媒会根据项目目标设定指标组合，例如曝光量、互动率、搜索指数变化与转化数据等，并在项目结束后提供复盘报告，分析哪些内容表现更好、后续可以如何优化。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle" style="color:#fff">和美亚传媒聊聊你的品牌课题</h2>
+          <p>无论是一次新品发布，还是一整年的传播规划，欢迎把你的想法发给我们。美亚传媒会在两个工作日内回复，并提供初步的方向建议。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="mailto:hello@meiyamedia.example">发送合作邮件</a>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>美亚传媒</h3>
+        <p>美亚传媒是专注品牌整合营销的传播机构，以内容创意与媒体投放能力为基础，帮助品牌建立长期可积累的传播资产。</p>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <ul>
+          <li><a href="#services">品牌策略与定位</a></li>
+          <li><a href="#services">内容创意与短视频</a></li>
+          <li><a href="#services">媒体投放与分发</a></li>
+          <li><a href="#services">全域公关与口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解更多</h3>
+        <ul>
+          <li><a href="#cases">精选案例</a></li>
+          <li><a href="#news">行业观察</a></li>
+          <li><a href="#team">团队视野</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美亚传媒 · 品牌整合营销服务机构</span>
+      <span>内容创意 · 媒体投放 · 公关传播</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button id="topBtn" type="button" aria-label="回到页面顶部" title="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 案例筛选：标签 + 搜索
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var searchInput = document.getElementById('caseSearch');
+  var cards = document.querySelectorAll('#caseGrid .case-card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var okTag = (currentTag === '全部') || (tag === currentTag);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var liked = btn.getAttribute('data-liked') === 'true';
+      if(liked){
+        btn.setAttribute('data-liked','false');
+        btn.textContent = '👍 ' + base;
+      }else{
+        btn.setAttribute('data-liked','true');
+        btn.textContent = '👍 ' + (base + 1);
+        showToast('已记录你的认可');
+      }
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      // 关闭其他项
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = null;
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? null : panel.scrollHeight + 'px';
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，欢迎分享'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  document.getElementById('topBtn').addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "美亚传媒",
+      "alternateName": "Meiya Media",
+      "description": "美亚传媒是专注品牌整合营销的传播机构，提供内容创意策划、短视频制作、媒体投放与全域公关服务。",
+      "url": "https://www.meiyamedia.example/",
+      "foundingDate": "2014",
+      "areaServed": "CN",
+      "knowsAbout": ["品牌整合营销", "内容创意", "媒体投放", "短视频制作", "公关传播"]
+    },
+    {
+      "@type": "WebSite",
+      "name": "美亚传媒",
+      "url": "https://www.meiyamedia.example/",
+      "inLanguage": "zh-CN",
+      "description": "美亚传媒品牌官网，介绍核心服务、代表案例、行业观察与团队。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "美亚传媒主要服务哪类客户？",
+          "acceptedAnswer": {"@type": "Answer", "text": "美亚传媒服务的客户覆盖消费品、科技、文旅、健康生活方式等行业，既有成长期品牌，也有需要焕新形象的成熟企业。"}
+        },
+        {
+          "@type": "Question",
+          "name": "合作流程是怎样的？",
+          "acceptedAnswer": {"@type": "Answer", "text": "合作一般分为需求沟通、品牌诊断、方案提案、执行排期与效果复盘五个阶段。"}
+        },
+        {
+          "@type": "Question",
+          "name": "可以只做内容制作，不涉及媒介投放吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以。美亚传媒的服务模块支持独立交付，客户可根据自身团队能力灵活选择。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
